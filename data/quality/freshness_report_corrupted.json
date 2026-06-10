@@ -1,0 +1,9 @@
+{
+  "latest_published": "2026-05-06",
+  "oldest_published": "2010-01-01",
+  "stale_rows": 1,
+  "total_rows": 20,
+  "is_fresh": true,
+  "min_age_days": 35,
+  "freshness_threshold_days": 180
+}

@@ -1,0 +1,36 @@
+{
+  "report_name": "repaired_quality",
+  "success": true,
+  "checks": {
+    "row_count": {
+      "success": true,
+      "observed": 23,
+      "expected_min": 5
+    },
+    "paper_id_nulls": {
+      "success": true,
+      "observed": 0
+    },
+    "paper_id_uniqueness": {
+      "success": true,
+      "observed_duplicates": 0
+    },
+    "title_nulls": {
+      "success": true,
+      "observed": 0
+    },
+    "summary_nulls": {
+      "success": true,
+      "observed": 0
+    },
+    "summary_length": {
+      "success": true,
+      "observed_short_count": 0
+    },
+    "freshness": {
+      "success": true,
+      "stale_count": 0,
+      "threshold_days": 180
+    }
+  }
+}
